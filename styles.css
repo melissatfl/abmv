@@ -1,7 +1,7 @@
 @font-face {
-  font-family: Manrope;
-  src: url(assets/manrope.woff2) format("woff2");
-  font-weight: 400 800;
+  font-family: Inter;
+  src: url(assets/inter.woff2) format("woff2");
+  font-weight: 100 900;
   font-display: swap;
 }
 :root {
@@ -9,7 +9,7 @@
   --blue: #304fa5;
   --red: #cf222a;
   --light: #f1f6fc;
-  font: 500 1rem/1.6 Manrope, Arial, sans-serif;
+  font: 500 1rem/1.6 Inter, Arial, sans-serif;
   color: var(--ink);
   scroll-behavior: smooth;
 }
